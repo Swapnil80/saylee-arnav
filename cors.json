@@ -1,0 +1,19 @@
+[
+  {
+    "origin": [
+      "http://localhost:8888",
+      "http://localhost:5173"
+    ],
+    "method": ["GET", "PUT", "HEAD", "OPTIONS"],
+    "responseHeader": [
+      "Content-Type",
+      "Content-Length",
+      "Content-Disposition",
+      "ETag",
+      "x-goog-resumable",
+      "x-goog-meta-uploader-device-id",
+      "x-goog-meta-uploader-name"
+    ],
+    "maxAgeSeconds": 3600
+  }
+]

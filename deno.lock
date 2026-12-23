@@ -1,0 +1,43 @@
+{
+  "version": "5",
+  "remote": {
+    "https://edge.netlify.com/": "607baf43414ddf5d42a24cf0e0ac7d03cc02fbc96f21bc34f027935060e28793",
+    "https://edge.netlify.com/bootstrap/config.ts": "6a2ce0e544e15e8f8883a5c18da5948e37fd0f2619f68cb31f3af53c51817025",
+    "https://edge.netlify.com/bootstrap/context.ts": "2260177df4a7d692f31177ccbf2de969cd8db1269c564a45517d6e47fd7d248f",
+    "https://edge.netlify.com/bootstrap/cookie.ts": "8b0baae708989ca183c6f3b4ab3d029e6abcbc2e43f93edeb0ff447b3bbc3a05",
+    "https://edge.netlify.com/bootstrap/edge_function.ts": "0c6c24959154a4ac64e24077adea5b4d23f01704a1dd1290df56fa9e4c6801f3",
+    "https://edge.netlify.com/bootstrap/globals/types.ts": "f79afade93efdf853a0751499b13e66e79303ce1d5303e129737b51c50a431a1"
+  },
+  "workspace": {
+    "packageJson": {
+      "dependencies": [
+        "npm:@google-cloud/firestore@^7.11.0",
+        "npm:@google-cloud/storage@^7.15.2",
+        "npm:@netlify/functions@^2.8.2",
+        "npm:@testing-library/jest-dom@^6.9.1",
+        "npm:@testing-library/react@^16.3.3",
+        "npm:@testing-library/user-event@^14.6.15",
+        "npm:@types/file-saver@^2.0.7",
+        "npm:@types/node@^22.10.5",
+        "npm:@types/react-dom@^18.3.5",
+        "npm:@types/react@^18.3.18",
+        "npm:@vitejs/plugin-react@^4.3.4",
+        "npm:@vitest/coverage-v8@^4.1.12",
+        "npm:autoprefixer@^10.4.20",
+        "npm:browser-image-compression@^2.0.2",
+        "npm:file-saver@^2.0.5",
+        "npm:jsdom@^29.1.1",
+        "npm:jszip@^3.10.1",
+        "npm:lucide-react@0.468",
+        "npm:postcss@^8.4.49",
+        "npm:qrcode.react@^4.2.0",
+        "npm:react-dom@^18.3.1",
+        "npm:react@^18.3.1",
+        "npm:tailwindcss@^3.4.17",
+        "npm:typescript@^5.7.3",
+        "npm:vite@^6.0.7",
+        "npm:vitest@^4.1.12"
+      ]
+    }
+  }
+}

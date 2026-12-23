@@ -3,6 +3,11 @@
   publish = "dist"
   functions = "netlify/functions"
 
+[build.environment]
+  # VITE_* variables are intentionally public in the browser bundle
+  SECRETS_SCAN_OMIT_KEYS = "VITE_COUPLE_NAMES,VITE_WEDDING_DATE,VITE_WEDDING_SUBTITLE"
+  SECRETS_SCAN_OMIT_PATHS = "node_modules/**"
+
 [functions]
   node_bundler = "esbuild"
   external_node_modules = ["@google-cloud/firestore", "@google-cloud/storage"]

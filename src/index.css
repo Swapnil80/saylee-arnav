@@ -28,6 +28,10 @@
     font-family: 'Cormorant Garamond', 'Playfair Display', Georgia, serif;
   }
 
+  .font-script {
+    font-family: 'Great Vibes', 'Cormorant Garamond', Georgia, cursive;
+  }
+
   button,
   a {
     touch-action: manipulation;

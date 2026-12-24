@@ -22,6 +22,7 @@ describe('/qr Host QR Code Studio', () => {
     render(<App />);
 
     expect(screen.getByText(/Scan to share your photos with us!/i)).toBeInTheDocument();
+    expect(screen.getByText(/26th & 27th December 2026/i)).toBeInTheDocument();
 
     const urlInput = screen.getByLabelText(/Live Album URL/i);
     await user.clear(urlInput);

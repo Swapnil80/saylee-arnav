@@ -195,7 +195,8 @@ describe('Welcome Screen, Profile & Shared Gallery Flows', () => {
       expect(screen.getByText(/3 new photos added — Tap to refresh/i)).toBeInTheDocument();
     });
 
-    const user = userEvent.setup({ advanceTimers: vi.advanceTimersByTime });
+    vi.useRealTimers();
+    const user = userEvent.setup();
     await user.click(screen.getByText(/3 new photos added — Tap to refresh/i));
 
     await waitFor(() => {

@@ -59,19 +59,19 @@ export function QrPage({ onBack, onNotify }: QrPageProps) {
       ctx.fillRect(0, 0, W, H);
     }
 
-    // 2. Soft feathered warm-parchment overlay over the center text/QR region (including static DECEMBER 2026)
+    // 2. Soft feathered warm-parchment overlay over the center text/QR region (covers static text & URL cleanly)
     ctx.save();
-    const grad = ctx.createRadialGradient(W / 2, H * 0.49, 260, W / 2, H * 0.49, 720);
+    const grad = ctx.createRadialGradient(W / 2, H * 0.50, 290, W / 2, H * 0.50, 790);
     grad.addColorStop(0, 'rgba(251, 241, 227, 0.99)');
-    grad.addColorStop(0.75, 'rgba(251, 241, 227, 0.98)');
+    grad.addColorStop(0.78, 'rgba(251, 241, 227, 0.98)');
     grad.addColorStop(1, 'rgba(251, 241, 227, 0)');
     ctx.fillStyle = grad;
-    ctx.fillRect(W * 0.14, H * 0.11, W * 0.72, H * 0.78);
+    ctx.fillRect(W * 0.12, H * 0.11, W * 0.76, H * 0.82);
 
-    // Extra clean solid-soft rectangle directly behind static text & QR
-    ctx.fillStyle = 'rgba(251, 241, 227, 0.97)';
+    // Extra clean solid-soft rectangle directly behind static text, note & URL
+    ctx.fillStyle = 'rgba(251, 241, 227, 0.98)';
     ctx.beginPath();
-    ctx.roundRect(W * 0.19, H * 0.125, W * 0.62, H * 0.73, 44);
+    ctx.roundRect(W * 0.16, H * 0.125, W * 0.68, H * 0.785, 44);
     ctx.fill();
     ctx.restore();
 
@@ -169,14 +169,14 @@ export function QrPage({ onBack, onNotify }: QrPageProps) {
                 className="pointer-events-none absolute inset-0 h-full w-full object-cover"
               />
 
-              {/* Soft parchment mask covering static sample center (including DECEMBER 2026) while preserving border & floral corners */}
+              {/* Soft parchment mask covering static sample center (including note & bottom URL) while preserving border & floral corners */}
               <div
                 aria-hidden="true"
-                className="pointer-events-none absolute inset-x-[17.5%] top-[11.5%] bottom-[12.5%] rounded-3xl bg-[#FBF1E3]/95 blur-[6px]"
+                className="pointer-events-none absolute inset-x-[14%] top-[11.5%] bottom-[7.5%] rounded-3xl bg-[#FBF1E3]/95 blur-[6px]"
               />
               <div
                 aria-hidden="true"
-                className="pointer-events-none absolute inset-x-[19%] top-[12.5%] bottom-[13.5%] rounded-3xl bg-[#FBF1E3]/98"
+                className="pointer-events-none absolute inset-x-[16%] top-[12.5%] bottom-[8.5%] rounded-3xl bg-[#FBF1E3]/98"
               />
 
               {/* Live Editable Content */}
